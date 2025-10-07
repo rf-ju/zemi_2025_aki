@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>宇都宮グループ - 多様な事業で、未来の礎を築く。</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* --- テーマカラー ---
+         * 基調色 (ダークブルー): #0A2A43 -> bg-slate-900
+         * サブカラー (ライトグレー): #F0F0F0 -> bg-gray-100
+         * アクセント (ゴールド): #D4AF37 -> text-amber-500, border-amber-500
+        */
+        body {
+            font-family: 'Noto Sans JP', 'Inter', sans-serif;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Inter', sans-serif;
+        }
+        .hero-section {
+            background-size: cover;
+            background-position: center;
+            transition: background-image 1s ease-in-out;
+        }
+        .section-title {
+            font-weight: 900;
+            font-size: 2.25rem; /* 36px */
+            line-height: 2.5rem; /* 40px */
+        }
+        .loader svg {
+            animation: spin 1s linear infinite;
+        }
+        @keyframes spin {
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-white sticky top-0 z-50 shadow-md">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-slate-900">
+                宇都宮グループ
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#concept" class="text-gray-600 hover:text-amber-500 transition">コンセプト</a>
+                <a href="#services" class="text-gray-600 hover:text-amber-500 transition">事業内容</a>
+                <a href="#gallery" class="text-gray-600 hover:text-amber-500 transition">ギャラリー</a>
+                <a href="#faq" class="text-gray-600 hover:text-amber-500 transition">よくある質問</a>
+                <a href="#info" class="text-gray-600 hover:text-amber-500 transition">会社情報</a>
+            </div>
+             <button id="mobile-menu-button" class="md:hidden focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pt-2 pb-4">
+            <a href="#concept" class="block py-2 text-gray-600 hover:text-amber-500 transition">コンセプト</a>
+            <a href="#services" class="block py-2 text-gray-600 hover:text-amber-500 transition">事業内容</a>
+            <a href="#gallery" class="block py-2 text-gray-600 hover:text-amber-500 transition">ギャラリー</a>
+            <a href="#faq" class="block py-2 text-gray-600 hover:text-amber-500 transition">よくある質問</a>
+            <a href="#info" class="block py-2 text-gray-600 hover:text-amber-500 transition">会社情報</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section h-[60vh] md:h-[80vh] bg-gray-400 flex items-center justify-center text-white relative">
+            <div class="absolute inset-0 bg-black opacity-40"></div>
+            <div id="hero-image-loader" class="absolute inset-0 flex items-center justify-center">
+                 <div class="loader"><svg class="w-12 h-12 text-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6m0 0v6m0-6h6m-6 0H6" /></svg></div>
+            </div>
+            <div class="text-center z-10 p-4">
+                <h1 class="text-4xl md:text-6xl font-black leading-tight tracking-tight mb-4 shadow-text">
+                    多様な事業で、未来の礎を築く。
+                </h1>
+                <p class="text-lg md:text-xl max-w-2xl mx-auto">
+                    私たちはインフラから最先端技術まで、社会のあらゆる領域で価値を創造し、持続可能な未来に貢献します。
+                </p>
+            </div>
+        </section>
+
+        <!-- Concept Section -->
+        <section id="concept" class="py-16 md:py-24 bg-gray-50">
+            <div class="container mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+                <div class="order-2 md:order-1">
+                    <h2 class="section-title text-slate-900 mb-6">未来を築き、世界を繋ぐ</h2>
+                    <p class="text-gray-600 leading-relaxed mb-4">
+                        宇都宮グループは、単一の事業領域にとどまりません。私たちは、社会基盤を支えるインフラ事業から、未来を創造する先端技術研究、そして人々の生活を豊かにする多様なサービスまで、幅広い分野で事業を展開しています。
+                    </p>
+                    <p class="text-gray-600 leading-relaxed">
+                        それぞれの事業が持つ専門性と、グループ全体で共有されるビジョンがシナジーを生み出し、複雑化する現代社会の課題に対して、包括的かつ革新的なソリューションを提供します。私たちの使命は、事業を通じて人々の暮らしを支え、より良い世界の実現に貢献することです。
+                    </p>
+                </div>
+                <div id="concept-image-container" class="order-1 md:order-2 aspect-video min-h-[250px] rounded-lg shadow-xl overflow-hidden">
+                    <!-- Image will be loaded here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="py-16 md:py-24">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="section-title text-slate-900">事業内容</h2>
+                    <p class="text-gray-600 mt-2 max-w-2xl mx-auto">社会の根幹を支え、未来を切り拓く3つの中核事業をご紹介します。</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Service 1 -->
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300">
+                        <div id="service1-image-container" class="aspect-video min-h-[220px]"></div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-slate-900 mb-2">サステナブル・インフラ</h3>
+                            <p class="text-gray-600">スマートシティ技術と再生可能エネルギーを統合し、環境と調和した持続可能な社会基盤を構築します。</p>
+                        </div>
+                    </div>
+                    <!-- Service 2 -->
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300">
+                        <div id="service2-image-container" class="aspect-video min-h-[220px]"></div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-slate-900 mb-2">グローバル・リスクマネジメント</h3>
+                            <p class="text-gray-600">地政学的リスク分析から現地でのオペレーションまで、お客様の海外展開を包括的にサポートします。</p>
+                        </div>
+                    </div>
+                    <!-- Service 3 -->
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300">
+                        <div id="service3-image-container" class="aspect-video min-h-[220px]"></div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-slate-900 mb-2">フューチャー・イノベーション</h3>
+                            <p class="text-gray-600">AI、バイオなど最先端分野への投資と研究開発を通じて、未来の産業と新たな価値を創造します。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="py-16 md:py-24 bg-slate-900 text-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                     <h2 class="section-title mb-2">ギャラリー</h2>
+                     <p class="text-gray-300 max-w-2xl mx-auto">私たちのビジョンと活動の一端をご覧ください。</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div id="gallery1-image-container" class="aspect-square min-h-[300px] rounded-lg shadow-lg overflow-hidden"></div>
+                    <div id="gallery2-image-container" class="aspect-square min-h-[300px] rounded-lg shadow-lg overflow-hidden"></div>
+                    <div id="gallery3-image-container" class="aspect-square min-h-[300px] rounded-lg shadow-lg overflow-hidden"></div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- FAQ Section -->
+        <section id="faq" class="py-16 md:py-24 bg-gray-50">
+            <div class="container mx-auto px-6 max-w-3xl">
+                <div class="text-center mb-12">
+                    <h2 class="section-title text-slate-900">よくある質問</h2>
+                </div>
+                <div class="space-y-6">
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <h3 class="font-bold text-lg text-slate-900 mb-2">Q. どのような分野のコンサルティングが可能ですか？</h3>
+                        <p class="text-gray-600">A. 戦略立案からIT導入、M&A、リスク管理まで、幅広い分野の専門家がお客様の課題解決をワンストップで支援します。</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <h3 class="font-bold text-lg text-slate-900 mb-2">Q. 海外でのプロジェクト実績はありますか？</h3>
+                        <p class="text-gray-600">A. アジア、アフリカ、南米など、世界各地で大規模なインフラ開発や事業投資の実績がございます。詳細についてはお問い合わせください。</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <h3 class="font-bold text-lg text-slate-900 mb-2">Q. 貴社の強みは何ですか？</h3>
+                        <p class="text-gray-600">A. 建設から金融、先端技術まで多岐にわたる事業ポートフォリオを活かし、複合的な課題に対して包括的なソリューションを提供できる点です。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Info Section -->
+        <section id="info" class="py-16 md:py-24">
+            <div class="container mx-auto px-6 grid md:grid-cols-2 gap-12">
+                <div>
+                    <h2 class="section-title text-slate-900 mb-6">会社情報</h2>
+                    <div class="space-y-4 text-gray-700">
+                        <p><strong>社名:</strong> 宇都宮グループ (Utsunomiya Group)</p>
+                        <p><strong>所在地:</strong> 栃木県宇都宮市大通り1-1-1 Utsunomiya Group Tower</p>
+                        <p><strong>電話番号:</strong> 028-000-0000</p>
+                        <p><strong>事業内容:</strong> 総合インフラ、金融・投資、コンサルティング、研究開発、他</p>
+                        <p><strong>設立:</strong> 1955年4月1日</p>
+                    </div>
+                </div>
+                <div>
+                    <div class="bg-gray-200 w-full h-full min-h-[400px] rounded-lg flex items-center justify-center">
+                       <!-- This is a placeholder for an embedded map. -->
+                        <iframe 
+                            class="w-full h-full border-0 rounded-lg"
+                            loading="lazy" 
+                            allowfullscreen 
+                            referrerpolicy="no-referrer-when-downgrade"
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3209.775836239634!2d139.8812239152796!3d36.55990897999818!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x601f6338b251e391%3A0x853e833b88594a11!2z5a6F6YO95a6u5aCC5pm2!5e0!3m2!1sja!2sjp!4v1672531200000!5m2!1sja!2sjp"
+                            title="Location Map">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-gray-300 py-6">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; <span id="current-year"></span> 宇都宮グループ. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script type="module">
+        document.addEventListener('DOMContentLoaded', async () => {
+            // Mobile Menu Toggle
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenuButton.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            // Set current year in footer
+            document.getElementById('current-year').textContent = new Date().getFullYear();
+
+            // --- Image Generation Logic ---
+            const imageGenerationQueue = [
+                {
+                    prompt: "A breathtaking panoramic view of a futuristic, sprawling metropolis at dawn, with sleek skyscrapers, flying vehicles, and interconnected bridges. The city is clean, technologically advanced, and harmonious with nature. Photorealistic, epic, cinematic lighting, wide-angle shot.",
+                    elementId: 'hero'
+                },
+                {
+                    prompt: "A diverse team of professionals (male and female, various ethnicities) in a modern, sunlit boardroom, collaborating around a holographic projection of a smart city. They are engaged and optimistic. Corporate, professional, bright, photorealistic.",
+                    elementId: 'concept-image-container'
+                },
+                {
+                    prompt: "An architectural rendering of a sustainable city district, featuring buildings with green roofs, solar panels, vertical gardens, and clean energy transportation like electric trams. Lush greenery is integrated into the urban landscape. High-detail, photorealistic, vibrant.",
+                    elementId: 'service1-image-container'
+                },
+                {
+                    prompt: "A sophisticated global command center with multiple large screens displaying world maps, data visualizations, and satellite feeds. A team of analysts is monitoring the information. High-tech, serious tone, blue and white color palette, cinematic.",
+                    elementId: 'service2-image-container'
+                },
+                {
+                    prompt: "A scientist in a clean, futuristic laboratory, examining a glowing DNA helix on a transparent screen. The lab is filled with advanced scientific equipment. Sterile, minimalist, bright lighting, focus on technology.",
+                    elementId: 'service3-image-container'
+                },
+                {
+                    prompt: "A stunning aerial shot of a futuristic suspension bridge at night, illuminated with blue and white LED lights, connecting two parts of a glittering city over a calm body of water. Dynamic, architectural photography, long exposure.",
+                    elementId: 'gallery1-image-container'
+                },
+                {
+                    prompt: "An international team of engineers in hard hats and safety vests, reviewing blueprints on a tablet at a large-scale construction site for a high-speed railway. The sun is setting in the background. Collaborative, industrial, warm lighting, photorealistic.",
+                    elementId: 'gallery2-image-container'
+                },
+                {
+                    prompt: "Interior of a large, modern data center with rows of glowing server racks. The perspective is clean and symmetrical. Blue ambient lighting, high-tech, sense of scale.",
+                    elementId: 'gallery3-image-container'
+                }
+            ];
+
+            const generateImage = async (prompt, elementId) => {
+                const container = document.getElementById(elementId);
+                if (!container) return;
+
+                const isHero = elementId === 'hero';
+                const loaderContainer = isHero ? document.getElementById('hero-image-loader') : container;
+
+                // Show loader
+                loaderContainer.innerHTML = `<div class="loader w-full h-full flex items-center justify-center ${isHero ? '' : 'bg-gray-200 rounded-lg'}"><svg class="animate-spin h-10 w-10 ${isHero ? 'text-white' : 'text-gray-600'}" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48l2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48l2.83-2.83"></path></svg></div>`;
+                
+                try {
+                    const apiKey = ""; // APIキーはここに設定（デモ用のため空）
+                    const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/imagen-3.0-generate-002:predict?key=${apiKey}`;
+                    const payload = { instances: [{ prompt: prompt }], parameters: { "sampleCount": 1 } };
+                    
+                    const response = await fetch(apiUrl, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(payload)
+                    });
+
+                    if (!response.ok) {
+                        throw new Error(`HTTP error! status: ${response.status}`);
+                    }
+                    
+                    const result = await response.json();
+                    
+                    if (result.predictions && result.predictions[0]?.bytesBase64Encoded) {
+                        const imageUrl = `data:image/png;base64,${result.predictions[0].bytesBase64Encoded}`;
+                        if (isHero) {
+                            container.style.backgroundImage = `url(${imageUrl})`;
+                            loaderContainer.innerHTML = ''; // Hide loader
+                        } else {
+                            container.innerHTML = `<img src="${imageUrl}" alt="${prompt.substring(0, 50)}" class="w-full h-full object-cover">`;
+                        }
+                    } else {
+                         throw new Error('Image data not found in response.');
+                    }
+                } catch (error) {
+                    console.error(`Error generating image for ${elementId}:`, error);
+                    const errorHtml = `<div class="w-full h-full flex items-center justify-center bg-red-100 text-red-700 rounded-lg p-4"><p>画像の読み込みに失敗しました。</p></div>`;
+                     if (isHero) {
+                        loaderContainer.innerHTML = errorHtml;
+                     } else {
+                        container.innerHTML = errorHtml;
+                     }
+                }
+            };
+
+            // Process image queue sequentially
+            for (const item of imageGenerationQueue) {
+                await generateImage(item.prompt, item.elementId);
+            }
+        });
+    </script>
+</body>
+</html>
